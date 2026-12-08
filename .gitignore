@@ -1,0 +1,12 @@
+# Datos del curso: NO se suben (base del examen ni de los desafíos)
+*.csv
+*.zip
+base_E3/
+datos/
+# Salidas de la herramienta
+salida*/
+*.png
+# R
+.Rhistory
+.RData
+.Rproj.user/
