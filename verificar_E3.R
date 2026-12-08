@@ -7,8 +7,9 @@
 # 1. Rehace el lector del D4 por OTRO camino (joins de data.table: non-equi para ticker->id,
 #    rolling join para el tipo de cambio) y compara las series diarias con serie_cartera.csv.
 # 2. Recalcula las metricas del D4 desde esa serie independiente.
-# 3. D5: paridad put-call, binomial y Monte Carlo contra Black-Scholes, duracion con un bono a mano,
-#    DV01 = D x V x 1 pb, limites de la curva.
+# 3. D5: paridad put-call, binomial y Monte Carlo contra Black-Scholes, DV01 = D x V x 1 pb,
+#    duracion + convexidad mas cerca del cambio real que la duracion sola, RMSE y limites de la
+#    curva, y r = z(T) con la curva reconstruida desde los betas.
 # 4. D6: t de Newey-West contra sandwich::NeweyWest, L = 0 contra el t clasico, log-verosimilitud del
 #    GARCH con dnorm, QLIKE recalculado.
 # No modifica la carpeta de datos.
